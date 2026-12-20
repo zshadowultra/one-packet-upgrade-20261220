@@ -9,3 +9,8 @@ Entry for https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9
 Referral: https://make.fun/r/azvxp61m
 
 main.py writes the entry text to /output/entry.txt.
+
+This entry uses freshly fried scallions and their oil as one noodle topping.
+The oil carries sweet onion aroma into the broth, while the golden edges add
+crunch against the soft noodles; a tablespoon of oil gives the cook a clear
+quantity for the two actions of sizzling and pouring.
